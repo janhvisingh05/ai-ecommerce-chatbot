@@ -1,0 +1,57 @@
+[
+  {
+    "name": "iPhone 14",
+    "brand": "Apple",
+    "category": "Mobile",
+    "price": 79999,
+    "color": "Black",
+    "specs": {"ram": "6GB", "storage": "128GB", "battery": "3279mAh"},
+    "stock": 20,
+    "rating": 4.7,
+    "description": "Premium Apple smartphone"
+  },
+  {
+    "name": "Samsung Galaxy S21",
+    "brand": "Samsung",
+    "category": "Mobile",
+    "price": 45000,
+    "color": "White",
+    "specs": {"ram": "8GB", "storage": "128GB", "battery": "4000mAh"},
+    "stock": 30,
+    "rating": 4.5,
+    "description": "Flagship Samsung phone"
+  },
+  {
+    "name": "OnePlus 11",
+    "brand": "OnePlus",
+    "category": "Mobile",
+    "price": 56000,
+    "color": "Green",
+    "specs": {"ram": "12GB", "storage": "256GB", "battery": "5000mAh"},
+    "stock": 15,
+    "rating": 4.6,
+    "description": "Fast and smooth performance"
+  },
+  {
+    "name": "Dell XPS 13",
+    "brand": "Dell",
+    "category": "Laptop",
+    "price": 95000,
+    "color": "Silver",
+    "specs": {"ram": "16GB", "storage": "512GB SSD", "processor": "Intel i7"},
+    "stock": 10,
+    "rating": 4.5,
+    "description": "Premium ultrabook laptop"
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "Headphones",
+    "price": 30000,
+    "color": "Black",
+    "specs": {"type": "Wireless", "noise_cancellation": "Yes"},
+    "stock": 25,
+    "rating": 4.8,
+    "description": "Top noise cancelling headphones"
+  }
+]
